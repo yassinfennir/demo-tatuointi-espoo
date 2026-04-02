@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ink Lab Espoo | Tatuointistudio | Taidetta ihollesi</title>
+  <meta name="description" content="Ink Lab Espoo - Ammattimainen tatuointistudio Espoossa. Realismi, traditional, minimalistinen, japanilainen. Varaa ilmainen konsultaatio.">
+  <meta name="keywords" content="tatuointi espoo, tattoo espoo, tatuointistudio, tattoo studio espoo, tatuointi helsinki">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-ink">INK</span><span class="logo-lab">LAB</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Avaa valikko">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#artistit">Artistit</a></li>
+        <li><a href="#galleria">Galleria</a></li>
+        <li><a href="#tyylit">Tyylit</a></li>
+        <li><a href="#hinnat">Hinnat</a></li>
+        <li><a href="#jalkilhoito">Jalkihoito</a></li>
+        <li><a href="#faq">UKK</a></li>
+        <li><a href="#arvostelut">Arvostelut</a></li>
+        <li><a href="#sijainti">Sijainti</a></li>
+        <li><a href="#varaus" class="nav-cta">Varaa aika</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-content">
+      <p class="hero-pre">ESPOO, FINLAND</p>
+      <h1 class="hero-title">Taidetta<br><span class="hero-accent">ihollesi</span></h1>
+      <p class="hero-sub">Ammattitaitoista tatuointia uniikilla visiolla. Jokainen tyomme on mestriteos.</p>
+      <div class="hero-actions">
+        <a href="#varaus" class="btn btn-primary">Varaa ilmainen konsultaatio</a>
+        <a href="#galleria" class="btn btn-outline">Katso portfolio</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">2500+</span>
+          <span class="stat-label">Tatuointia</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">8+</span>
+          <span class="stat-label">Vuotta</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">4.9</span>
+          <span class="stat-label">Google</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Vierita alas</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ARTISTS -->
+  <section class="section" id="artistit">
+    <div class="container">
+      <p class="section-pre">Tiimimme</p>
+      <h2 class="section-title">Artistit</h2>
+      <p class="section-desc">Jokainen artistimme tuo oman unikin nakemyksensa ja erikoisosaamisensa.</p>
+      <div class="artists-grid">
+        <div class="artist-card">
+          <div class="artist-img">
+            <div class="artist-placeholder">
+              <span>MK</span>
+            </div>
+            <div class="artist-overlay">
+              <a href="https://instagram.com" target="_blank" class="artist-ig">@mikko.ink</a>
+            </div>
+          </div>
+          <div class="artist-info">
+            <h3>Mikko Korhonen</h3>
+            <p class="artist-style">Realismi &amp; Muotokuva</p>
+            <p class="artist-bio">10 vuoden kokemus fotorealistisista tatuoinneista. Erikoistunut muotokuviin ja luontoteemoihin.</p>
+          </div>
+        </div>
+        <div class="artist-card">
+          <div class="artist-img">
+            <div class="artist-placeholder">
+              <span>SL</span>
+            </div>
+            <div class="artist-overlay">
+              <a href="https://instagram.com" target="_blank" class="artist-ig">@sara.tattoo</a>
+            </div>
+          </div>
+          <div class="artist-info">
+            <h3>Sara Lahtinen</h3>
+            <p class="artist-style">Traditional &amp; Neo-Traditional</p>
+            <p class="artist-bio">Bold linjat, kirkkaat varit. Perinteinen tatuointitaide modernilla otteella.</p>
+          </div>
+        </div>
+        <div class="artist-card">
+          <div class="artist-img">
+            <div class="artist-placeholder">
+              <span>JV</span>
+            </div>
+            <div class="artist-overlay">
+              <a href="https://instagram.com" target="_blank" class="artist-ig">@jenna.lines</a>
+            </div>
+          </div>
+          <div class="artist-info">
+            <h3>Jenna Virtanen</h3>
+            <p class="artist-style">Minimalistinen &amp; Fine Line</p>
+            <p class="artist-bio">Hienostunutta viivatatuointia ja minimalistista designia. Pienempi on kauniimpaa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-dark" id="galleria">
+    <div class="container">
+      <p class="section-pre">Portfolio</p>
+      <h2 class="section-title">Galleria</h2>
+      <p class="section-desc">Tutustu toihimme. Jokainen tatuointi on suunniteltu ja toteutettu yksilollisesti.</p>
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">Kaikki</button>
+        <button class="filter-btn" data-filter="realismi">Realismi</button>
+        <button class="filter-btn" data-filter="traditional">Traditional</button>
+        <button class="filter-btn" data-filter="minimalistinen">Minimalistinen</button>
+        <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+      </div>
+      <div class="gallery-masonry">
+        <div class="gallery-item tall" data-category="realismi">
+          <div class="gallery-placeholder">
+            <span>Realismi</span>
+            <small>Muotokuva</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="traditional">
+          <div class="gallery-placeholder">
+            <span>Traditional</span>
+            <small>Ruusu</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="minimalistinen">
+          <div class="gallery-placeholder">
+            <span>Fine Line</span>
+            <small>Geometrinen</small>
+          </div>
+        </div>
+        <div class="gallery-item tall" data-category="blackwork">
+          <div class="gallery-placeholder">
+            <span>Blackwork</span>
+            <small>Hiha</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="realismi">
+          <div class="gallery-placeholder">
+            <span>Realismi</span>
+            <small>Luonto</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="traditional">
+          <div class="gallery-placeholder">
+            <span>Neo-Trad</span>
+            <small>Elain</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="minimalistinen">
+          <div class="gallery-placeholder">
+            <span>Minimalistinen</span>
+            <small>Teksti</small>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="blackwork">
+          <div class="gallery-placeholder">
+            <span>Blackwork</span>
+            <small>Ornamentti</small>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-cta">
+        <a href="https://instagram.com" target="_blank" class="btn btn-outline">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+          Lisaa toita Instagramissa
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLES -->
+  <section class="section" id="tyylit">
+    <div class="container">
+      <p class="section-pre">Erikoisalat</p>
+      <h2 class="section-title">Tatuointityylit</h2>
+      <p class="section-desc">Hallitsemme laajan valikoiman tyylejä. Löydä omasi.</p>
+      <div class="styles-grid">
+        <div class="style-card">
+          <div class="style-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="20"/><path d="M24 4C24 4 14 14 14 24s10 20 10 20"/><path d="M24 4C24 4 34 14 34 24s-10 20-10 20"/><path d="M4 24h40"/></svg>
+          </div>
+          <h3>Realismi</h3>
+          <p>Fotorealistisia tatuointeja jotka heräävät henkiin ihollasi. Muotokuvat, elaimet, luonto.</p>
+        </div>
+        <div class="style-card">
+          <div class="style-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z"/></svg>
+          </div>
+          <h3>Traditional</h3>
+          <p>Klassinen amerikkalainen tyyli. Bold linjat, kirkkaat värit, ajattomat motiivit.</p>
+        </div>
+        <div class="style-card">
+          <div class="style-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4v40M4 24h40M10 10l28 28M38 10L10 38"/></svg>
+          </div>
+          <h3>Minimalistinen</h3>
+          <p>Yksinkertainen on kaunista. Fine line -tatuoinnit, pienet symbolit ja hienostuneet kuviot.</p>
+        </div>
+        <div class="style-card">
+          <div class="style-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="20" r="12"/><path d="M12 32c0 8 24 8 24 0"/><path d="M20 16c0-4 8-4 8 0s-8 4-8 0"/></svg>
+          </div>
+          <h3>Japanilainen</h3>
+          <p>Irezumi-perinne. Lohikäärmeet, koi-kalat, kirsikankukat ja aallot.</p>
+        </div>
+        <div class="style-card">
+          <div class="style-icon">
+            <svg viewBox="0 0 48 48" fill="currentColor"><rect x="8" y="8" width="32" height="32" rx="4"/></svg>
+          </div>
+          <h3>Blackwork</h3>
+          <p>Täysin mustalla musteella. Geometriset kuviot, ornamentit, tribal ja dotwork.</p>
+        </div>
+        <div class="style-card">
+          <div class="style-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="16" cy="20" r="8" opacity="0.5"/><circle cx="32" cy="20" r="8" opacity="0.5"/><circle cx="24" cy="32" r="8" opacity="0.5"/></svg>
+          </div>
+          <h3>Watercolor</h3>
+          <p>Akvarellimainen tyyli ilman selkeitä rajoja. Värit sulautuvat kuin maalauksessa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section section-dark" id="hinnat">
+    <div class="container">
+      <p class="section-pre">Hinnasto</p>
+      <h2 class="section-title">Hinnat</h2>
+      <p class="section-desc">Jokainen tatuointi hinnoitellaan yksilollisesti koon, yksityiskohtien ja sijainnin mukaan.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-label">Konsultaatio</div>
+          <div class="price-amount">Ilmainen</div>
+          <p>Keskustellaan ideastasi, suunnitellaan tatuointi ja sovitaan yksityiskohdat.</p>
+          <ul class="price-features">
+            <li>30 min tapaaminen</li>
+            <li>Tyylin valinta</li>
+            <li>Koon ja sijainnin suunnittelu</li>
+            <li>Hinta-arvio</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <div class="price-label">Pieni tatuointi</div>
+          <div class="price-amount">alk. <span>80&euro;</span></div>
+          <p>Pienet symbolit, tekstit ja yksinkertaiset kuviot.</p>
+          <ul class="price-features">
+            <li>Koko: 3-8 cm</li>
+            <li>Kesto: 30-90 min</li>
+            <li>Fine line / minimalistinen</li>
+            <li>1 sessio</li>
+          </ul>
+        </div>
+        <div class="price-card price-card-featured">
+          <div class="price-badge">Suosituin</div>
+          <div class="price-label">Keskikokoinen</div>
+          <div class="price-amount">alk. <span>200&euro;</span></div>
+          <p>Yksityiskohtaisemmat työt ja suuremmat kuviot.</p>
+          <ul class="price-features">
+            <li>Koko: 8-20 cm</li>
+            <li>Kesto: 2-4 tuntia</li>
+            <li>Kaikki tyylit</li>
+            <li>1-2 sessiota</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <div class="price-label">Iso tatuointi</div>
+          <div class="price-amount">alk. <span>500&euro;</span></div>
+          <p>Selkä, rintakehä ja muut suuret alueet.</p>
+          <ul class="price-features">
+            <li>Koko: 20+ cm</li>
+            <li>Kesto: 4+ tuntia</li>
+            <li>Kaikki tyylit</li>
+            <li>2-4+ sessiota</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <div class="price-label">Hiha / Projekti</div>
+          <div class="price-amount">Tarjous</div>
+          <p>Täydet ja puolikkaat hihat, selka- ja rintapaneelit.</p>
+          <ul class="price-features">
+            <li>Raataloity suunnitelma</li>
+            <li>Useita sessioita</li>
+            <li>Maksusuunnitelma</li>
+            <li>Henkilokohtainen hinta-arvio</li>
+          </ul>
+        </div>
+      </div>
+      <p class="pricing-note">Lopullinen hinta maaraytyy konsultaation perusteella. Varaukseen tarvitaan 50&euro; ennakkomaksu.</p>
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+  <section class="section" id="varaus">
+    <div class="container">
+      <p class="section-pre">Ota yhteytta</p>
+      <h2 class="section-title">Varaa konsultaatio</h2>
+      <p class="section-desc">Tayta lomake ja otamme sinuun yhteytta 24 tunnin sisalla.</p>
+      <form class="booking-form" id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nimi *</label>
+            <input type="text" id="name" name="name" required placeholder="Koko nimesi">
+          </div>
+          <div class="form-group">
+            <label for="email">Sahkoposti *</label>
+            <input type="email" id="email" name="email" required placeholder="nimi@esimerkki.fi">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Puhelinnumero</label>
+            <input type="tel" id="phone" name="phone" placeholder="+358 40 123 4567">
+          </div>
+          <div class="form-group">
+            <label for="artist">Toiveartisti</label>
+            <select id="artist" name="artist">
+              <option value="">Ei valinetta</option>
+              <option value="mikko">Mikko Korhonen - Realismi</option>
+              <option value="sara">Sara Lahtinen - Traditional</option>
+              <option value="jenna">Jenna Virtanen - Minimalistinen</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="style">Tatuointityyli *</label>
+            <select id="style" name="style" required>
+              <option value="">Valitse tyyli</option>
+              <option value="realismi">Realismi</option>
+              <option value="traditional">Traditional / Neo-Traditional</option>
+              <option value="minimalistinen">Minimalistinen / Fine Line</option>
+              <option value="japanilainen">Japanilainen</option>
+              <option value="blackwork">Blackwork / Dotwork</option>
+              <option value="watercolor">Watercolor</option>
+              <option value="muu">Muu / En ole varma</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="size">Arvioitu koko *</label>
+            <select id="size" name="size" required>
+              <option value="">Valitse koko</option>
+              <option value="pieni">Pieni (3-8 cm)</option>
+              <option value="keskikokoinen">Keskikokoinen (8-20 cm)</option>
+              <option value="iso">Iso (20+ cm)</option>
+              <option value="hiha">Hiha / Iso projekti</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="placement">Sijainti kehossa *</label>
+          <input type="text" id="placement" name="placement" required placeholder="Esim. vasen kasi, olkavarsi, selka...">
+        </div>
+        <div class="form-group">
+          <label for="description">Kuvaus tatuoinnista *</label>
+          <textarea id="description" name="description" rows="4" required placeholder="Kerro ideastasi mahdollisimman tarkasti. Mita elementteja, millainen tunnelma, onko referenssikuvia?"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="reference">Referenssikuvat (linkki)</label>
+          <input type="url" id="reference" name="reference" placeholder="Pinterest / Google Drive / Instagram linkki">
+        </div>
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" name="firstTattoo" value="yes">
+            <span>Tama on ensimmainen tatuointini</span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Lahetä varaus</button>
+        <p class="form-note">Vastaamme kaikkiin yhteydenottoihin 24h sisalla. Konsultaatio on aina ilmainen.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- AFTERCARE -->
+  <section class="section section-dark" id="jalkilhoito">
+    <div class="container">
+      <p class="section-pre">Hoito-ohjeet</p>
+      <h2 class="section-title">Jalkihoito</h2>
+      <p class="section-desc">Oikea jalkihoito on avain kauniiseen ja kestavaan tatuointiin.</p>
+      <div class="aftercare-timeline">
+        <div class="aftercare-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Paivat 1-3</h3>
+            <p>Pida suojakalvo paikallaan 2-4 tuntia. Pese hellavaraisesti laaketieteellisella saippualla. Taputtele kuivaksi. Levita ohut kerros hoitovoidetta.</p>
+          </div>
+        </div>
+        <div class="aftercare-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Paivat 4-14</h3>
+            <p>Pese 2-3 kertaa paivassa. Pidä iho kosteana hoitovoiteella. Ala raavi tai nypellä kuoriutuvaa ihoa. Valtta tiukkoja vaatteita alueella.</p>
+          </div>
+        </div>
+        <div class="aftercare-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Paivat 14-30</h3>
+            <p>Iho paranee syvemmilta kerroksilta. Jatka kosteutusta. Valtta suoraa auringonvaloa. Ei uimista tai saunaa viela.</p>
+          </div>
+        </div>
+        <div class="aftercare-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Pitkaikaishoito</h3>
+            <p>Kayta aina aurinkosuojaa tatuoinnin paalla (SPF 50). Pidä iho kosteutettuna. Tatuointi saattaa tarvita korjauksen 4-6 viikon jalkeen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <p class="section-pre">Usein kysyttya</p>
+      <h2 class="section-title">Kysymyksia &amp; vastauksia</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Kuinka paljon tatuointi sattuu?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Kipu riippuu sijainnista. Vahan kipeimmat: olkavarsi, reisi, pohje. Kipeimmät: kylkiluut, selkaranka, kyynarpaa. Useimmat kuvailevat tunnetta "kuumaksi raapimiseksi". Kaytamme puudutusvoiteita tarvittaessa.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Kuinka kauan paraneminen kestaa?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Pinnallinen paraneminen kestaa 2-3 viikkoa. Syvempi paraneminen 4-6 viikkoa. Taydellinen paraneminen voi kestaa 3-6 kuukautta. Jälkihoito-ohjeiden noudattaminen nopeuttaa prosessia.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Mika on ikäraja tatuoinnille?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Suomen lain mukaan tatuoinnin voi ottaa 18-vuotiaana. Henkilollisyystodistus vaaditaan aina. Alle 18-vuotiaille emme tee tatuointeja edes huoltajan luvalla.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Miten valmistaudun tatuointisessioon?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Nuku hyvin edellisena yonä. Syo kunnon ateria ennen sessiota. Juo runsaasti vettä. Valta alkoholia 24h ennen. Pukeudu mukavastivaatteet joista pääsee helposti käsiksi tatuoitavaan alueeseen.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Voiko tatuoinnin poistaa?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Kyllä, laserpoisto on mahdollista mutta se on kallis ja hidas prosessi. Siksi suosittelemme aina perusteellista suunnittelua. Teemme myös peittotaunteja (cover-up) vanhalle tatuoinnille.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Tarjoatteko korjaussessioita?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Kyllä! Ensimmainen korjaus (touch-up) on ilmainen 3 kuukauden sisalla tatuoinnista, kunhan jalkilhoito-ohjeita on noudatettu. Sen jälkeen korjaukset hinnoitellaan erikseen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section section-dark" id="arvostelut">
+    <div class="container">
+      <p class="section-pre">Asiakkaiden kokemuksia</p>
+      <h2 class="section-title">Arvostelut</h2>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"Mikko teki uskomattoman realistisen muotokuvan. En olisi voinut toivoa parempaa tulosta. Erittain ammattimainen kokemus alusta loppuun."</p>
+          <div class="review-author">
+            <span class="review-name">Antti K.</span>
+            <span class="review-detail">Realismi - Olkavarsi</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"Tama oli ensimmainen tatuointini ja Jenna teki kokemuksesta todella rennon. Fine line -tatuointi on taysin ihana. Suosittelen lammolla!"</p>
+          <div class="review-author">
+            <span class="review-name">Emilia R.</span>
+            <span class="review-detail">Fine Line - Ranne</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"Saran tekema traditional-ruusu on taysin mahtava. Varit ovat kirkkaat ja linjat tarkat. Studio on siisti ja hygieeninen. 10/10."</p>
+          <div class="review-author">
+            <span class="review-name">Lauri M.</span>
+            <span class="review-detail">Traditional - Kasi</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"Kolmas tatuointini Ink Labilla. Aina yhtä laadukas tulos. Hinnat ovat reilut ja artistit ovat aidosti lahjakkaita. Paras studio Espoossa!"</p>
+          <div class="review-author">
+            <span class="review-name">Noora S.</span>
+            <span class="review-detail">Blackwork - Selka</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="section" id="sijainti">
+    <div class="container">
+      <p class="section-pre">Loyda meidat</p>
+      <h2 class="section-title">Sijainti &amp; aukioloajat</h2>
+      <div class="location-grid">
+        <div class="location-info">
+          <div class="location-block">
+            <h3>Osoite</h3>
+            <p>Ink Lab Espoo<br>Leppavaarankatu 12<br>02600 Espoo, Finland</p>
+          </div>
+          <div class="location-block">
+            <h3>Aukioloajat</h3>
+            <ul class="hours-list">
+              <li><span>Maanantai</span><span>Suljettu</span></li>
+              <li><span>Tiistai - Perjantai</span><span>10:00 - 19:00</span></li>
+              <li><span>Lauantai</span><span>10:00 - 17:00</span></li>
+              <li><span>Sunnuntai</span><span>Suljettu</span></li>
+            </ul>
+          </div>
+          <div class="location-block">
+            <h3>Yhteystiedot</h3>
+            <p>
+              <a href="tel:+358401234567">+358 40 123 4567</a><br>
+              <a href="mailto:info@inklabespoo.fi">info@inklabespoo.fi</a>
+            </p>
+          </div>
+          <div class="location-socials">
+            <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://tiktok.com" target="_blank" class="social-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="location-map">
+          <div class="map-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <p>Leppavaarankatu 12, Espoo</p>
+            <a href="https://maps.google.com" target="_blank" class="btn btn-outline btn-sm">Avaa Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-ink">INK</span><span class="logo-lab">LAB</span>
+          <p>Ammattimaista tatuointitaidetta Espoossa vuodesta 2018.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Sivusto</h4>
+          <a href="#artistit">Artistit</a>
+          <a href="#galleria">Galleria</a>
+          <a href="#tyylit">Tyylit</a>
+          <a href="#hinnat">Hinnat</a>
+        </div>
+        <div class="footer-links">
+          <h4>Tietoa</h4>
+          <a href="#jalkilhoito">Jalkihoito</a>
+          <a href="#faq">UKK</a>
+          <a href="#sijainti">Sijainti</a>
+          <a href="#varaus">Varaa aika</a>
+        </div>
+        <div class="footer-links">
+          <h4>Seuraa</h4>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://facebook.com" target="_blank">Facebook</a>
+          <a href="https://tiktok.com" target="_blank">TikTok</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ink Lab Espoo. Kaikki oikeudet pidatetaan.</p>
+        <p class="footer-credit">Verkkosivut: <a href="https://elfennir.com" target="_blank">elfennir.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* Navigation toggle */
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    const nav = document.getElementById('nav');
+
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      navToggle.classList.toggle('active');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        navToggle.classList.remove('active');
+      });
+    });
+
+    /* Sticky nav */
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    /* Smooth scroll */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    /* FAQ accordion */
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isOpen = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        if (!isOpen) item.classList.add('active');
+      });
+    });
+
+    /* Gallery filter */
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.gallery-item').forEach(item => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.style.display = '';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    /* Form submit */
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.textContent = 'Lahetetty! Otamme yhteytta pian.';
+      btn.disabled = true;
+      btn.style.background = '#16a34a';
+    });
+
+    /* Scroll animations */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.artist-card, .style-card, .price-card, .review-card, .aftercare-step, .gallery-item, .faq-item').forEach(el => {
+      el.classList.add('animate');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
